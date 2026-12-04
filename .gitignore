@@ -1,0 +1,8 @@
+*.iso
+*.vmdk
+*.vdi
+*.ova
+*.qcow2
+~$*
+.DS_Store
+Thumbs.db
